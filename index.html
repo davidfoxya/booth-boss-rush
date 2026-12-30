@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<title>Booth Boss Rush — 60 Seconds. Three Bosses.</title>
+<meta name="description" content="A 60-second booth mini-game: tap the boss, hit the glowing weak point for 3x crits, dodge the red lanes, beat all three bosses before time runs out.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="stage">
+  <canvas id="game" width="960" height="540" aria-label="Booth Boss Rush game canvas"></canvas>
+  <div id="toolbar">
+    <button id="muteBtn" type="button" aria-label="Toggle sound">🔊 Sound: On (M)</button>
+    <button id="fsBtn" type="button" aria-label="Toggle fullscreen">⛶ Fullscreen (F)</button>
+  </div>
+  <p id="hint">Click / tap the boss to attack &nbsp;•&nbsp; Hit the glowing weak point = 3× CRIT &nbsp;•&nbsp; Click the ground or use ← → to dodge red lanes &nbsp;•&nbsp; Space = attack</p>
+</main>
+<script src="game.js"></script>
+</body>
+</html>
