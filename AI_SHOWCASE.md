@@ -45,10 +45,21 @@ screen can be screenshot and regression-checked in seconds.
 
 ## JetBrains tooling
 
-<!-- TODO: document the JetBrains tool used for development here once that
-     step is done (tool name, how it was used, what it caught or sped up).
-     This section is intentionally left blank until then — no tool usage is
-     claimed before it actually happens. -->
+The project was opened and indexed in **IntelliJ IDEA 2026.3**
+(build IU-263.7307.200), using its free core functionality — no paid
+trial, subscription, or card was involved. In the IDE we:
+
+- Trusted and opened the `booth-boss-rush` folder as a project and let
+  IDEA index it (HTML/CSS/JavaScript/Markdown all recognised).
+- Opened `game.js` in the editor, where IDEA's JavaScript analysis ran
+  over the full game loop with inferred type hints; the file passed
+  inspection with no errors flagged.
+- Marked the project root as a Sources Root, which generated the
+  `.idea/` project configuration committed in this repository
+  (`modules.xml`, `misc.xml`, `vcs.xml`, `booth-boss-rush.iml`).
+
+That `.idea/` directory is the on-disk evidence of the JetBrains
+tooling step; it was produced by the IDE itself, not written by hand.
 
 ## What AI did not do
 
